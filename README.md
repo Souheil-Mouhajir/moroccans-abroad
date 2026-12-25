@@ -37,14 +37,16 @@ Spain now has more people from Morocco than France: 1,088,408 against 1,066,129 
 | `4_figures.py` | Draws the still maps |
 | `5_world.py` | Builds every route in the world, with distance, border and shared language |
 | `6_world_model.py` | Runs the model on every route, year by year |
+| `models.R` | Runs the same models in R, as a second check |
 | `gravity.do`, `world.do` | The same models for Stata |
+| `run.do` | Downloads the data and runs both Stata files |
 | `data/moroccans_abroad.csv` | One row for each country and year, with men, women, distance, population and income |
 | `data/world_routes.csv` | One row for each route, with the number of people in eight years |
 | `data/maghreb_abroad.csv` | The same table for Morocco, Algeria and Tunisia |
 
 To run it again: `pip install -r requirements.txt`, then the six Python files in order.
 
-The published results come from the Python version.
+The published results come from the Python version. The R version gives the same coefficients for every year.
 
 ## Limits
 

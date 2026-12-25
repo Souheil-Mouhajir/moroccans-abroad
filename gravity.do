@@ -1,6 +1,7 @@
 * Why do Moroccans live where they live? A gravity model, 1990 to 2024.
 * Run this file from the main folder of the project.
 clear all
+capture log close
 log using "gravity.log", replace text
 import delimited "data/moroccans_abroad.csv", varnames(1)
 
