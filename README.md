@@ -46,7 +46,7 @@ Spain now has more people from Morocco than France: 1,088,408 against 1,066,129 
 
 To run it again: `pip install -r requirements.txt`, then the six Python files in order.
 
-The published results come from the Python version. The R version gives the same coefficients for every year.
+The published results come from the Python version. The R and Stata (StataNow 19) versions give the same coefficients.
 
 ## Limits
 
